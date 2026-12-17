@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "musical-osm",
+  "main": "src/worker.ts",
+  "compatibility_date": "2025-12-17",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "none"
+  },
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "musical-osm.chiubaca.com",
+      "zone_name": "chiubaca.com",
+      "custom_domain": true
+    }
+  ]
+}

@@ -1,9 +1,9 @@
+# Musical OSM
+
 <div align="center">
   <h1> Musical OSM </h1>
-  <p>🎶 The sound of OpenStreetMap edits 🎵</p> 
+  <p>🎶 The sound of OpenStreetMap edits 🎵</p>
 </div>
-
-
 
 A data visualisation that explores the use of music and geography. Whenever a new [Open Street Map edit](https://www.openstreetmap.org/) has been commited, a relaxing chime sounds and the location is pin-pointed on the map.
 
@@ -13,7 +13,7 @@ Similar project [Listen to Wikipedia](http://listen.hatnote.com/).
 
 [Blogged](https://dev.to/chiubaca/what-inspired-you-to-learn-to-code-4iel)
 
-[Live App](https://musical-osm.netlify.app/)
+[Live App](https://musical-osm.chiubaca.com/)
 
 ---
 
@@ -21,20 +21,28 @@ Similar project [Listen to Wikipedia](http://listen.hatnote.com/).
 
 Clone the project and `cd` into the project.
 
-## Ensure you have Netlify CLI installed
+## Install Dependencies
 
-This is required to run the edge function locally.
-
-```
-npm install netlify-cli -g
-```
-
-## Install Dependancies
 ```
 npm i
 ```
 
 ## Running dev server
+
 ```
-npm run netlify:dev 
+npm run dev
+```
+
+## Running with the Cloudflare Worker
+
+```
+npm run worker:dev
+```
+
+# Deploying
+
+The app is hosted on Cloudflare Workers with Workers Static Assets.
+
+```
+npm run deploy
 ```

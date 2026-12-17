@@ -4,18 +4,19 @@
   "version": "0.0.0",
   "scripts": {
     "dev": "vite ./src --port=5173",
-    "netlify:dev": "netlify dev",
     "build": "vite build ./src --outDir=../dist --emptyOutDir",
-    "serve": "vite preview"
+    "serve": "vite preview",
+    "worker:dev": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.5.3",
     "@types/leaflet": "^1.9.8",
     "typescript": "^5.2.2",
-    "vite": "^5.0.11"
+    "vite": "^5.0.11",
+    "wrangler": "^4.58.0"
   },
   "dependencies": {
-    "@netlify/edge-functions": "^2.3.0",
     "htmlparser2": "^9.1.0",
     "leaflet": "^1.7.1",
     "pako": "^2.0.3"
